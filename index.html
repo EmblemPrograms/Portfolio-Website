@@ -1,30 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio | Olajide Fawwas</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | Student Name</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="header-container">
-            <h1 class="logo">Olajide Fawwas</h1>
-            <nav class="main-nav">
-                <a href="">About</a>
-                <a href="">Skills</a>
-                <a href="">Projects</a>
-                <a href="">Contact</a>
-            </nav>
-        </div>
-    </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h2>Welcome to My Portfolio</h2>
-            <p>I'm Olajide Fawwas, a beginner web developer passionate about building and designing clean and responsive websites with HTML and CSS.</p>
-            <a href="#projects" class="btn">View My Work</a>
-        </div>
-    </section>
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="header-container">
+      <h1 class="logo">Olajide Fawwas</h1>
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO / INTRO ========== -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Hello, I'm Olajide Fawwas</h2>
+      <p>A beginner web developer passionate about building clean and responsive websites with HTML and CSS.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <p>
+          I am currently learning front-end web development. 
+          I enjoy turning ideas into real websites using HTML, CSS, Flexbox, and CSS Grid. 
+          My goal is to become a confident web developer and build useful projects.
+        </p>
+        <p>
+          This portfolio website is my first major project. 
+          It was built entirely with HTML and CSS and is hosted on GitHub Pages.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">Flexbox</div>
+        <div class="skill-card">CSS Grid</div>
+        <div class="skill-card">Responsive Design</div>
+        <div class="skill-card">Git & GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <img src="https://res.cloudinary.com/dxpbjxzfv/image/upload/v1786133864/2026-07-06_fx5yhr.png" alt="An image on work that you have done">
+          <h3>Product Card Grid</h3>
+          <p>A responsive product listing page built with CSS Grid and media queries.</p>
+          <span class="tag">HTML • CSS Grid</span>
+        </article>
+
+        <article class="project-card">
+          <img src="https://res.cloudinary.com/dxpbjxzfv/image/upload/v1786133864/2026-07-15_ni17y3.png" alt="An image on work that you have done">
+          <h3>Flexbox Navigation</h3>
+          <p>A clean and responsive navigation bar created using Flexbox.</p>
+          <span class="tag">HTML • Flexbox</span>
+        </article>
+
+        <article class="project-card">
+          <img src="https://res.cloudinary.com/dxpbjxzfv/image/upload/v1786133865/2026-08-05_1_lk5jgl.png" alt="An image on work that you have done">
+          <h3>Personal Portfolio</h3>
+          <p>This website – my first complete project published on GitHub Pages.</p>
+          <span class="tag">HTML • CSS • Responsive</span>
+        </article>
+
+        <article class="project-card">
+          <img src="https://res.cloudinary.com/dxpbjxzfv/image/upload/v1786133865/2026-08-02_qv9as0.png" alt="An image on work that you have done">
+          <h3>Product Card Grid</h3>
+          <p>A responsive product listing page built with CSS Grid and media queries.</p>
+          <span class="tag">HTML • CSS Grid</span>
+        </article>
+
+        <article class="project-card">
+          <img src="https://res.cloudinary.com/dxpbjxzfv/image/upload/v1786133865/2026-08-03_u4ceu8.png" alt="An image on work that you have done">
+          <h3>Flexbox Navigation</h3>
+          <p>A clean and responsive navigation bar created using Flexbox.</p>
+          <span class="tag">HTML • Flexbox</span>
+        </article>
+
+        <article class="project-card">
+          <img src="https://res.cloudinary.com/dxpbjxzfv/image/upload/v1786133865/2026-07-22_zyqa1m.png" alt="An image on work that you have done">
+          <h3>Personal Portfolio</h3>
+          <p>This website – my first complete project published on GitHub Pages.</p>
+          <span class="tag">HTML • CSS • Responsive</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <p>If you would like to connect or see more of my work, feel free to reach out.</p>
+      <div class="contact-info">
+        <p><strong>Email:</strong> fawwasolajide@gmail.com</p>
+        <p><strong>GitHub:</strong> github.com/EmblemPrograms</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Olajide Fawwas. Built with HTML & CSS. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
 </body>
 </html>
